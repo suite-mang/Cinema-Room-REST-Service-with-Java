@@ -1,0 +1,11 @@
+# Build output
+build/
+out/
+.gradle/
+
+# IDE
+.idea/
+*.iml
+
+# Hyperskill local metadata
+course-remote-info.yaml
